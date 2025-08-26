@@ -1,0 +1,31 @@
+  // useEffect(() => {
+  //   const searchEmployees = async () => {
+  //     try {
+  //       const response = await fetch(`${API_URL}/search`);
+  //       if (!response.ok) throw new Error("failed to fetch employees");
+  //       const data = await response.json();
+
+  //       // Convert object with numeric keys to proper array
+  //       let employees: Employee[];
+  //       if (Array.isArray(data)) {
+  //         employees = data;
+  //       } else if (data && typeof data === "object") {
+  //         // Handle object with numeric keys (like {0: {...}, 1: {...}, length: 2})
+  //         employees = Object.keys(data)
+  //           .filter((key) => !isNaN(Number(key))) // Only numeric keys
+  //           .map((key) => data[key])
+  //           .filter((item) => item && typeof item === "object"); // Ensure valid objects
+  //       } else {
+  //         employees = [];
+  //       }
+  //       console.log(employees);
+  //       setEmp(employees);
+  //     } catch (error) {
+  //       console.log("Error loading favorites", error);
+  //       Alert.alert("Error", "Failed to load employees.");
+  //     } finally {
+  //       setLoading(false);
+  //     }
+  //   };
+  //   searchEmployees();
+  // }, []);
